@@ -1,1 +1,1 @@
-<p align="justify">IJNSA Published under the Creative Commons Attribution (CC BY) license. The journal allows readers to freely read, download, copy, distribute, print, search, or link to the full texts of its articles and to use them for any other lawful purpose<br /></p>
+### IJNSA Published under the Creative Commons Attribution (CC BY) license. The journal allows readers to freely read, download, copy, distribute, print, search, or link to the full texts of its articles and to use them for any other lawful purpose
